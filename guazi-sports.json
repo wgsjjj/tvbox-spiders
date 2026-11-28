@@ -3,7 +3,7 @@
   "name": "📺 88看球",
   "type": 3,
   "api": "csp_K88Sports",
-  "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs7.jar;md5;a9537f78d1ef97fb93ec981a6c45647a",
+  "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs8.jar;md5;918e799c35386dea6c1ec9369addcb0e",
   "ext": {
     "src": "k88"
   },
