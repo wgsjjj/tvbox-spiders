@@ -302,15 +302,12 @@
       "key": "茉莉",
       "name": "🌼茉莉 • 1080🌼",
       "type": 3,
-      "api": "csp_AppGet",
+      "api": "csp_MacCms",
       "searchable": 1,
-      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
       "timeout": 60,
-      "ext": {
-        "url": "http://103.236.72.182:3688",
-        "dataKey": "88689667dce61725",
-        "dataIv": "88689667dce61725"
-      }
+      "ext": "http://103.236.72.182:3688"
     }
   ],
   "lives": [
