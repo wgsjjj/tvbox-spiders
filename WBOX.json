@@ -123,18 +123,6 @@
       "timeout": 60
     },
     {
-      "key": "gugu",
-      "name": "🐧咕咕 • 动漫🐧",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "url": "https://www.gugu3.com"
-      }
-    },
-    {
       "key": "hxanime",
       "name": "🌊海星 • 动漫🌊",
       "type": 3,
