@@ -18,6 +18,21 @@ TVBox / 影视仓 订阅源。
 
 <!-- SPORTS-SUBSCRIPTION -->
 
+<!-- MIRROR-SPEED -->
+
+### 镜像速度（2026-11-29 晚高峰实测）
+
+| 镜像 | allspider.jar (2.5MB) | 结论 |
+|---|---|---|
+| **ghfast.top** | **3.4 秒（742KB/s）** | ✅ **jar 全走这个** |
+| gh-proxy.com | 59.7 秒（43KB/s） | 备用 |
+| ghproxy.net | 213 秒（12KB/s） | 仅作 JSON 兜底 |
+
+**所以配置里 jar 字段统一写 ghfast.top**，JSON 入口保留三个镜像。
+JSON 只有 7KB，从哪个镜像拉差别不大；jar 是 11KB~2.5MB，必须走快的。
+
+如果 ghfast.top 哪天挂了，把配置里所有 `ghfast.top` 批量替换成 `gh-proxy.com` 即可。
+
 ## 体育订阅（直播）
 
 **两个站点：📺 88看球（NBA/欧冠） + ☕ 咖啡直播（足球/篮球）**
@@ -26,13 +41,13 @@ TVBox / 影视仓 订阅源。
 > **同一个 APP 里只导入一个**，否则会出现两份重复站点。
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/k88-1.json
+https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/k88-1.json
+```
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/k88-3b.json
 ```
 ```
 https://ghproxy.net/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/k88-2b.json
-```
-```
-https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/k88-3b.json
 ```
 
 | 文件 | 镜像 | 说明 |
