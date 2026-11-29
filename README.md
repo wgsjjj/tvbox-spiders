@@ -6,19 +6,20 @@ TVBox / 影视仓 订阅源。
 
 国内可用（推荐，走加速）：
 
-    https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/tvbox.json
+    https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/WBOX.json
 
-    https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/tvbox.json
+    https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/WBOX.json
 
 直连（境外/有代理时）：
 
-    https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/tvbox.json
+    https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/WBOX.json
 
 ## 文件说明
 
 | 文件 | 说明 |
 |---|---|
-| tvbox.json | 主配置（24 个点播源 + 1 个直播源） |
+| WBOX.json | **主配置（25 个点播源，含咸鱼影视）** |
+| tvbox.json | 旧版配置（已弃用，保留备份） |
 | 666.jar | 全局 spider（2,119,237 字节 md5=3c1e44eeaf4767e11a75cea90afee683） |
 | xiaopingguo.jar | 小苹果·荐片 |
 | spiders.jar | 独播库 / 大师兄 |
