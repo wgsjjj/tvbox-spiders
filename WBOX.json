@@ -1,12 +1,11 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/666.jar;md5;3c1e44eeaf4767e11a75cea90afee683",
+  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider.jar;md5;e53df4ef2f338e77a81252cf58146e7d",
   "sites": [
     {
       "key": "xiaopingguo",
       "name": "🍎小苹果 · 荐片",
       "type": 3,
       "api": "csp_Jianpian",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaopingguo.jar;md5;0ba100788615cf2234abcd175299b1a9",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -16,7 +15,6 @@
       "name": "独播库",
       "type": 3,
       "api": "csp_Dbku",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/spiders.jar;md5;2e47ee5b4020a580ef28797b7238e171",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -26,7 +24,6 @@
       "name": "🐒大师兄影视🐒",
       "type": 3,
       "api": "csp_Dsx",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/spiders.jar;md5;2e47ee5b4020a580ef28797b7238e171",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -78,7 +75,6 @@
       "name": "4K影视",
       "type": 3,
       "api": "csp_FourKVM",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/4kvm-spider.jar;md5;7dae92712450f110e1ae94c11e58b46a",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -192,7 +188,6 @@
       "name": "🍎红果•漫短🍎",
       "type": 3,
       "api": "csp_XYQHiker",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -202,7 +197,6 @@
       "name": "🍚去看吧 • 动漫🍚",
       "type": 3,
       "api": "csp_XYQHiker",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -275,7 +269,6 @@
       "name": "🐟 咸鱼影视",
       "type": 3,
       "api": "csp_Xianyu8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xy8.jar;md5;b9ae1c6468ace34627508a57dbe2522b",
       "ext": "",
       "searchable": 1,
       "quickSearch": 1,
@@ -303,8 +296,7 @@
         "decrypt": "1",
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
-      },
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/666v2.jar;md5;68c175ebda89a7e54acead9ab67f2f46"
+      }
     },
     {
       "key": "茉莉",
@@ -318,8 +310,7 @@
         "url": "http://103.236.72.182:3688",
         "dataKey": "88689667dce61725",
         "dataIv": "88689667dce61725"
-      },
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/666v2.jar;md5;68c175ebda89a7e54acead9ab67f2f46"
+      }
     }
   ],
   "lives": [
