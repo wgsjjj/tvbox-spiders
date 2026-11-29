@@ -19,7 +19,7 @@
       "name": "☕ 咖啡直播",
       "type": 3,
       "api": "csp_KFZB",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/kfzb-spider.jar;md5;57b819db1444902987ebae0ec7bf6361",
+      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/kfzb2.jar;md5;ee8563e284d4ff0071ac088d49131f9a",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
