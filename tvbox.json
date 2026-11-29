@@ -269,6 +269,17 @@
         ]
       },
       "timeout": 60
+    },
+    {
+      "key": "xianyu8",
+      "name": "🐟 咸鱼影视",
+      "type": 3,
+      "api": "csp_Xianyu8",
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xy8.jar;md5;b9ae1c6468ace34627508a57dbe2522b",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": [

@@ -6,24 +6,13 @@
       "name": "📺 88看球",
       "type": 3,
       "api": "csp_K88Sports",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs12.jar;md5;a6776816d49dfcd6e0f51b68b458265b",
       "ext": {
         "src": "k88"
       },
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0
-    },
-    {
-      "key": "xianyu8",
-      "name": "🐟 咸鱼影视",
-      "type": 3,
-      "api": "csp_Xianyu8",
-      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xy8.jar;md5;b9ae1c6468ace34627508a57dbe2522b",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "filterable": 0,
+      "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs12.jar;md5;a6776816d49dfcd6e0f51b68b458265b"
     }
   ],
   "lives": []
