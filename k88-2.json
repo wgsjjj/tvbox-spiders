@@ -15,15 +15,14 @@
       "filterable": 0
     },
     {
-      "key": "xianyu8",
-      "name": "🐟 咸鱼影视",
+      "key": "kfzb",
+      "name": "☕ 咖啡直播",
       "type": 3,
-      "api": "csp_Xianyu8",
-      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xy8.jar;md5;b9ae1c6468ace34627508a57dbe2522b",
-      "ext": "",
+      "api": "csp_KFZB",
+      "jar": "https://ghproxy.net/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/kfzb2.jar;md5;ee8563e284d4ff0071ac088d49131f9a",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 0
     }
   ],
   "lives": []

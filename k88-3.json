@@ -6,12 +6,22 @@
       "name": "📺 88看球",
       "type": 3,
       "api": "csp_K88Sports",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs10.jar;md5;992d4652557a2e98aeacec629d0e8548",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs12.jar;md5;a6776816d49dfcd6e0f51b68b458265b",
       "ext": {
         "src": "k88"
       },
       "searchable": 0,
       "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "kfzb",
+      "name": "☕ 咖啡直播",
+      "type": 3,
+      "api": "csp_KFZB",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/kfzb2.jar;md5;ee8563e284d4ff0071ac088d49131f9a",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     }
   ],
