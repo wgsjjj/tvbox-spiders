@@ -2,19 +2,19 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider.jar;md5;e53df4ef2f338e77a81252cf58146e7d",
   "sites": [
     {
-      "key": "xiaopingguo",
-      "name": "🍎小苹果 · 荐片",
+      "key": "dbku",
+      "name": "独播库",
       "type": 3,
-      "api": "csp_Jianpian",
+      "api": "csp_Dbku",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "dbku",
-      "name": "独播库",
+      "key": "xiaopingguo",
+      "name": "🍎小苹果 · 荐片",
       "type": 3,
-      "api": "csp_Dbku",
+      "api": "csp_Jianpian",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
