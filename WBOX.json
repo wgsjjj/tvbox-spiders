@@ -308,11 +308,5 @@
       "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hpw4cat.jar;md5;4e096580ea48b04b375362043ba4158c"
     }
   ],
-  "lives": [
-    {
-      "name": "IPTV·四川组播",
-      "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/live.m3u"
-    }
-  ]
+  "lives": []
 }
