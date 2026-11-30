@@ -301,11 +301,11 @@
       "key": "haopianwang",
       "name": "🎬 好片严选",
       "type": 3,
-      "api": "csp_Haopianwang",
+      "api": "csp_Haopianwang2",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/haopianwang-5fd29678.jar;md5;5fd29678e862ebf69b806782e42693c2"
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hpw2.jar;md5;06f5e5fc245c304e1e05c9fa7f7c84d7"
     }
   ],
   "lives": [
