@@ -296,6 +296,16 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "http://103.236.72.182:3688"
+    },
+    {
+      "key": "haopianwang",
+      "name": "🎬 好片严选",
+      "type": 3,
+      "api": "csp_Haopianwang",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/haopianwang-5fd29678.jar;md5;5fd29678e862ebf69b806782e42693c2"
     }
   ],
   "lives": [
