@@ -2,6 +2,24 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider.jar;md5;299782822a331e4f69310337039aea9b",
   "sites": [
     {
+      "key": "amj4k",
+      "name": "🍿爱美剧 • 4K🍿",
+      "type": 3,
+      "api": "csp_Amj4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xbjz",
+      "name": "🍊橘汁 • 4K🍊",
+      "type": 3,
+      "api": "csp_XbJz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "dbku",
       "name": "独播库",
       "type": 3,
@@ -29,15 +47,6 @@
       "filterable": 1
     },
     {
-      "key": "xbjz",
-      "name": "🍊橘汁 • 4K🍊",
-      "type": 3,
-      "api": "csp_XbJz",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "hetun4k",
       "name": "🐡河豚 • 4K🐡",
       "type": 3,
@@ -51,15 +60,6 @@
         ]
       },
       "timeout": 60
-    },
-    {
-      "key": "amj4k",
-      "name": "🍿爱美剧 • 4K🍿",
-      "type": 3,
-      "api": "csp_Amj4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "newgulu4k",
@@ -133,26 +133,6 @@
       "ext": "https://www.haixingdmx.com"
     },
     {
-      "key": "jibi",
-      "name": "🐤叽哔 • 动漫🐤",
-      "type": 3,
-      "api": "csp_MxOne",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.jibi.cc"
-    },
-    {
-      "key": "fanqie",
-      "name": "🍅番茄 • 动漫🍅",
-      "type": 3,
-      "api": "csp_MxOne",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.fqdm.cc"
-    },
-    {
       "key": "yinghua",
       "name": "🌸樱花 • 动漫🌸",
       "type": 3,
@@ -161,33 +141,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://www.yinhuadm.cc"
-    },
-    {
-      "key": "tuxiaobei",
-      "name": "🐰兔小贝 • 儿童🐰",
-      "type": 3,
-      "api": "csp_TuXiaoBei",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hongguo_manduan",
-      "name": "🍎红果•漫短🍎",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "qukanba",
-      "name": "🍚去看吧 • 动漫🍚",
-      "type": 3,
-      "api": "csp_XYQHiker",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "jpys",
