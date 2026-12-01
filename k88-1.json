@@ -1,12 +1,11 @@
 {
-  "spider": "",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports.jar;md5;e15130fe52d93a7a887a724c3452ddd3",
   "sites": [
     {
       "key": "k88",
       "name": "📺 88看球",
       "type": 3,
       "api": "csp_K88Sports",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/gs14.jar;md5;47d3c9a4a7a11946986c113a3fedce4b",
       "ext": {
         "src": "k88"
       },
@@ -19,7 +18,6 @@
       "name": "☕ 咖啡直播",
       "type": 3,
       "api": "csp_KFZB",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/kfzb8.jar;md5;08e3ff131a114a5bd3c9a68736ca9752",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
