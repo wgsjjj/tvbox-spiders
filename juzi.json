@@ -1,44 +1,46 @@
 {
-    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_1202h.jar;md5;e14dcb3ffcdb65b5034f1f965f42130b",
-    "sites":  [
-                  {
-                      "key":  "juzi",
-                      "name":  "🍊橘子4K🍊",
-                      "type":  3,
-                      "api":  "csp_Juzi",
-                      "searchable":  1,
-                      "quickSearch":  1,
-                      "filterable":  1,
-                      "ext":  {
-                                  "base":  "http://103.45.132.22:19987/app/bn/v2",
-                                  "bases":  [
-                                                "http://103.45.132.22:19987/app/bn/v2",
-                                                "http://124.221.3.182:19987/app/bn/v2"
-                                            ],
-                                  "pkg":  "com.jymqfh.xee",
-                                  "ver":  "3.0.8",
-                                  "vc":  "308",
-                                  "name":  "嘎嘎嘎嘎"
-                              }
-                  }
-              ],
-    "parses":  [
-
-               ],
-    "flags":  [
-                  "youku",
-                  "qq",
-                  "iqiyi",
-                  "qiyi",
-                  "letv",
-                  "sohu",
-                  "tudou",
-                  "pptv",
-                  "mgtv",
-                  "wasu",
-                  "bilibili"
-              ],
-    "lives":  [
-
-              ]
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_1202i.jar;md5;f32e72b0ea022272674e7425fbbbba3b",
+  "sites": [
+    {
+      "key": "juzi",
+      "name": "🍊橘子4K🍊",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "base": "http://103.45.132.22:19987/app/bn/v2",
+        "bases": [
+          "http://103.45.132.22:19987/app/bn/v2",
+          "http://124.221.3.182:19987/app/bn/v2"
+        ],
+        "pkg": "com.jymqfh.xee",
+        "ver": "3.0.8",
+        "vc": "308",
+        "name": "嘎嘎嘎嘎",
+        "lines": [
+          {
+            "name": "星海(猫猫)",
+            "url": "https://onvideo-safety.ssrcdn.com/ksc2/qDM5s9g5C99C3QSmSIgX1I-5_XOa80C670DR4DP0SEMoWtKRkVweWeuT3C__ZF_Q29Sb5vL_sLf5vVQIN5JwJzCpBVn6Q3oFsRaj8u_FD2Qx-GxkvecZkVNkP7wPk296CXEvmlepq3m5KpXA0BLzIrovwm4wNxnei7HaXdCy5gxj_ejMq-QGl9T9akPDrXGW.m3u8?pkey=AAX0mZwx25pmZdg4uYStV5jpLxOzMdA7mW12eizjxPLzhV--B-d3J3vuPqa1VyuY0TkgjkZVWsSGDemSEb3eFu6rSjmLT-j4bDaAj4aW4zjjEVzCxqaVjKIdzcWPIy5yAek"
+          }
+        ]
+      }
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": []
 }
