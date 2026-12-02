@@ -1,36 +1,44 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider11.jar;md5;bef2c9c2d45efef9bdf32fce091beaa6",
-  "sites": [
-    {
-      "key": "juzi",
-      "name": "🍊 橘子",
-      "type": 3,
-      "api": "csp_Juzi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "base": "http://103.45.132.22:19987/app/bn/v2",
-        "pkg": "com.jymqfh.xee",
-        "ver": "3.0.8",
-        "vc": "308",
-        "name": "嘎嘎嘎嘎"
-      }
-    }
-  ],
-  "parses": [],
-  "flags": [
-    "youku",
-    "qq",
-    "iqiyi",
-    "qiyi",
-    "letv",
-    "sohu",
-    "tudou",
-    "pptv",
-    "mgtv",
-    "wasu",
-    "bilibili"
-  ],
-  "lives": []
+    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_v9.jar;md5;59456ad87c4c129bbc510fb3dcbd1131",
+    "sites":  [
+                  {
+                      "key":  "juzi",
+                      "name":  "🍊 橘子",
+                      "type":  3,
+                      "api":  "csp_Juzi",
+                      "searchable":  1,
+                      "quickSearch":  1,
+                      "filterable":  1,
+                      "ext":  {
+                                  "base":  "http://103.45.132.22:19987/app/bn/v2",
+                                  "bases":  [
+                                                "http://103.45.132.22:19987/app/bn/v2",
+                                                "http://124.221.3.182:19987/app/bn/v2"
+                                            ],
+                                  "pkg":  "com.jymqfh.xee",
+                                  "ver":  "3.0.8",
+                                  "vc":  "308",
+                                  "name":  "嘎嘎嘎嘎"
+                              }
+                  }
+              ],
+    "parses":  [
+
+               ],
+    "flags":  [
+                  "youku",
+                  "qq",
+                  "iqiyi",
+                  "qiyi",
+                  "letv",
+                  "sohu",
+                  "tudou",
+                  "pptv",
+                  "mgtv",
+                  "wasu",
+                  "bilibili"
+              ],
+    "lives":  [
+
+              ]
 }
