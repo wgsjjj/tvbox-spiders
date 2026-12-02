@@ -1,5 +1,5 @@
 {
-    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;bb07d24122f89cd4f29b0cf2852f04ba",
+    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_v2.jar;md5;bb07d24122f89cd4f29b0cf2852f04ba",
     "sites":  [
                   {
                       "key":  "juzi",
