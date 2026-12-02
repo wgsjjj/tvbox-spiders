@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider10.jar;md5;ba413b897d5d6b388b56b2b0cb95e501",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider11.jar;md5;bef2c9c2d45efef9bdf32fce091beaa6",
   "sites": [
     {
       "key": "amj4k",
@@ -19,10 +19,10 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "base": "http://124.221.3.182:19987/app/bn/v2",
+        "base": "http://103.45.132.22:19987/app/bn/v2",
         "pkg": "com.jymqfh.xee",
-        "ver": "2.1.2",
-        "vc": "212",
+        "ver": "3.0.8",
+        "vc": "308",
         "name": "嘎嘎嘎嘎"
       }
     },

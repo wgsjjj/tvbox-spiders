@@ -1,35 +1,35 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;963ba6cd18022fcb96626842fa3c8491",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;2d77a94b40cd5504b606b51f8b63110c",
   "sites": [
     {
       "key": "juzi",
-      "name": "🍊 橘子A",
+      "name": "🍊 橘子",
       "type": 3,
       "api": "csp_Juzi",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "base": "http://124.221.3.182:19987/app/bn/v2",
+        "base": "http://103.45.132.22:19987/app/bn/v2",
         "pkg": "com.jymqfh.xee",
-        "ver": "2.1.2",
-        "vc": "212",
+        "ver": "3.0.8",
+        "vc": "308",
         "name": "嘎嘎嘎嘎"
       }
     },
     {
       "key": "juzi2",
-      "name": "🍊 橘子B",
+      "name": "🍊 橘子备用",
       "type": 3,
       "api": "csp_Juzi",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1,
       "ext": {
-        "base": "http://103.217.190.91:19987/app/bn/v2",
+        "base": "http://124.221.3.182:19987/app/bn/v2",
         "pkg": "com.jymqfh.xee",
-        "ver": "2.1.2",
-        "vc": "212",
+        "ver": "3.0.8",
+        "vc": "308",
         "name": "嘎嘎嘎嘎"
       }
     }
