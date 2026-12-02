@@ -1,52 +1,40 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;fd889e18d7629a46e9e4bb3ddf971f9b",
-  "sites": [
-    {
-      "key": "juzi",
-      "name": "🍊 橘子",
-      "type": 3,
-      "api": "csp_Juzi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "base": "http://103.45.132.22:19987/app/bn/v2",
-        "pkg": "com.jymqfh.xee",
-        "ver": "3.0.8",
-        "vc": "308",
-        "name": "嘎嘎嘎嘎"
-      }
-    },
-    {
-      "key": "juzi2",
-      "name": "🍊 橘子备用",
-      "type": 3,
-      "api": "csp_Juzi",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": {
-        "base": "http://124.221.3.182:19987/app/bn/v2",
-        "pkg": "com.jymqfh.xee",
-        "ver": "3.0.8",
-        "vc": "308",
-        "name": "嘎嘎嘎嘎"
-      }
-    }
-  ],
-  "parses": [],
-  "flags": [
-    "youku",
-    "qq",
-    "iqiyi",
-    "qiyi",
-    "letv",
-    "sohu",
-    "tudou",
-    "pptv",
-    "mgtv",
-    "wasu",
-    "bilibili"
-  ],
-  "lives": []
+    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;fd889e18d7629a46e9e4bb3ddf971f9b",
+    "sites":  [
+                  {
+                      "key":  "juzi",
+                      "name":  "🍊 橘子",
+                      "type":  3,
+                      "api":  "csp_Juzi",
+                      "searchable":  1,
+                      "quickSearch":  1,
+                      "filterable":  1,
+                      "ext":  {
+                                  "base":  "http://103.45.132.22:19987/app/bn/v2",
+                                  "pkg":  "com.jymqfh.xee",
+                                  "ver":  "3.0.8",
+                                  "vc":  "308",
+                                  "name":  "嘎嘎嘎嘎"
+                              }
+                  }
+              ],
+    "parses":  [
+
+               ],
+    "flags":  [
+                  "youku",
+                  "qq",
+                  "iqiyi",
+                  "qiyi",
+                  "letv",
+                  "sohu",
+                  "tudou",
+                  "pptv",
+                  "mgtv",
+                  "wasu",
+                  "bilibili"
+              ],
+    "lives":  [
+
+              ]
 }
