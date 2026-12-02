@@ -1,9 +1,9 @@
 {
-    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_1202f.jar;md5;155009e125dec14530512bed1f048769",
+    "spider":  "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi_1202g.jar;md5;6735a16ee40bdfa29515812403bfcbb0",
     "sites":  [
                   {
                       "key":  "juzi",
-                      "name":  "🍊 橘子",
+                      "name":  "橘子4K",
                       "type":  3,
                       "api":  "csp_Juzi",
                       "searchable":  1,
