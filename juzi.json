@@ -1,0 +1,52 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzi.jar;md5;247d498d6b0687209ae54be410209e6f",
+  "sites": [
+    {
+      "key": "juzi",
+      "name": "🍊 橘子A",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "base": "http://124.221.3.182:19987/app/bn/v2",
+        "pkg": "com.jymqfh.xee",
+        "ver": "2.1.2",
+        "vc": "212",
+        "name": "嘎嘎嘎嘎"
+      }
+    },
+    {
+      "key": "juzi2",
+      "name": "🍊 橘子B",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": {
+        "base": "http://103.217.190.91:19987/app/bn/v2",
+        "pkg": "com.jymqfh.xee",
+        "ver": "2.1.2",
+        "vc": "212",
+        "name": "嘎嘎嘎嘎"
+      }
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": []
+}
