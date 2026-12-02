@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider.jar;md5;299782822a331e4f69310337039aea9b",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider3.jar;md5;c09e6ad620b7a56fea48999b5a67a1ad",
   "sites": [
     {
       "key": "amj4k",
@@ -14,10 +14,17 @@
       "key": "xbjz",
       "name": "🍊橘汁 • 4K🍊",
       "type": 3,
-      "api": "csp_XbJz",
+      "api": "csp_Juzi",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "ext": {
+        "base": "http://124.221.3.182:19987/app/bn/v2",
+        "pkg": "com.jymqfh.xee",
+        "ver": "2.1.2",
+        "vc": "212",
+        "name": "嘎嘎嘎嘎"
+      }
     },
     {
       "key": "dbku",
