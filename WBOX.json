@@ -170,17 +170,6 @@
       "ext": "https://www.haixingdmx.com"
     },
     {
-      "key": "jpys",
-      "name": "🌏海外 • 1080🌏",
-      "type": 3,
-      "api": "csp_Jpys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://yvyeigh.com",
-      "timeout": 60
-    },
-    {
       "key": "banri",
       "name": "🍚半日 • 1080🍚",
       "type": 3,
@@ -252,15 +241,6 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "http://103.236.72.182:3688"
-    },
-    {
-      "key": "haopianwang",
-      "name": "🎬 好片严选",
-      "type": 3,
-      "api": "csp_Haopianwang",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     }
   ],
   "lives": []
