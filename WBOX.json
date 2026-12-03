@@ -146,16 +146,6 @@
       "ext": "https://www.haixingdmx.com"
     },
     {
-      "key": "yinghua",
-      "name": "🌸樱花 • 动漫🌸",
-      "type": 3,
-      "api": "csp_MacCms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.yinhuadm.cc"
-    },
-    {
       "key": "jpys",
       "name": "🌏海外 • 1080🌏",
       "type": 3,
