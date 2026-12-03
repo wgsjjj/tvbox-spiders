@@ -1,18 +1,29 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider14.jar;md5;418757bb99aa28a2efa94495fc5e6572",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider15.jar;md5;e1dfecad0fd1e002c0efa616e0be26ac",
   "sites": [
     {
-      "key": "amj4k",
-      "name": "🍿爱美剧 • 4K🍿",
+      "key": "dsx",
+      "name": "🐒WBOX师兄 4K🐒",
       "type": 3,
-      "api": "csp_Amj4K",
+      "api": "csp_DaShiXiong",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "ext": {
+        "host": "app2.dsx.ac",
+        "path": "/ndsx.php/v7/logs",
+        "pkg": "com.suishenji.cdscc.zaae",
+        "buildTime": "1794917097147",
+        "ver": "4.1.3",
+        "vc": "4013",
+        "platVer": "TKQ1.220829.002 test-keys",
+        "signMd5": "720faa1f13f291fd0ea6bc7e3e18c44c",
+        "apkLength": "32212155"
+      }
     },
     {
       "key": "xbjz",
-      "name": "🍊橘子4K🍊",
+      "name": "🍊WBOX橘子 4K🍊",
       "type": 3,
       "api": "csp_Juzi",
       "searchable": 1,
@@ -29,6 +40,15 @@
         "vc": "308",
         "name": "嘎嘎嘎嘎"
       }
+    },
+    {
+      "key": "amj4k",
+      "name": "🍿爱美剧 • 4K🍿",
+      "type": 3,
+      "api": "csp_Amj4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "dbku",
