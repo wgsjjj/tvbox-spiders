@@ -1,0 +1,17 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider16.jar;md5;a466c20d5010174c192f02848464d884",
+  "sites": [
+    {
+      "key": "hongguo",
+      "name": "🍅红果短剧🍅",
+      "type": 3,
+      "api": "csp_HongGuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": []
+}
