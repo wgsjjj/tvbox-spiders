@@ -1,0 +1,18 @@
+{
+  "_说明": "红果短剧 - 远程 Python 源。需要壳支持 Python 引擎且能加载远端 py。",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hongguo.py",
+  "sites": [
+    {
+      "key": "hongguo",
+      "name": "🍎红果短剧🍎",
+      "type": 3,
+      "api": "py_hongguo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": []
+}
