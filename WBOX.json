@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider15.jar;md5;e1dfecad0fd1e002c0efa616e0be26ac",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider16.jar;md5;a466c20d5010174c192f02848464d884",
   "sites": [
     {
       "key": "dsx",
@@ -232,6 +232,15 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "http://103.236.72.182:3688"
+    },
+    {
+      "key": "hongguo",
+      "name": "🍅红果短剧🍅",
+      "type": 3,
+      "api": "csp_HongGuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     }
   ],
   "lives": []
