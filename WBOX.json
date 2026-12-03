@@ -84,15 +84,6 @@
       "timeout": 60
     },
     {
-      "key": "newgulu4k",
-      "name": "🌀新咕噜 • 4K🌀",
-      "type": 3,
-      "api": "csp_NewGulu4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "fourkvm",
       "name": "4K影视",
       "type": 3,
