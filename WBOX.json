@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours7.jar;md5;1060a228f4b4e61ab4067fdc8d37d2d3",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours8.jar;md5;e3978f20703e9ac99ea314fb0304f51c",
   "sites": [
     {
       "key": "amj4k",
@@ -87,6 +87,21 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "河豚",
+      "name": "🐡河豚 • 4K🐡",
+      "type": 3,
+      "api": "csp_HeTun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "http://43.241.18.119:18004"
+        ]
+      }
     }
   ],
   "parses": [],
