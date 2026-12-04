@@ -1,6 +1,16 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/allspider17.jar;md5;9b873dbf57ff6e59a88ef48c7d2d8421",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours7.jar;md5;1060a228f4b4e61ab4067fdc8d37d2d3",
   "sites": [
+    {
+      "key": "amj4k",
+      "name": "🍿 WBOX爱美剧.4k🍿",
+      "type": 3,
+      "api": "csp_Aimeiju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60
+    },
     {
       "key": "dsx",
       "name": "🐒WBOX师兄 4K🐒",
@@ -42,55 +52,6 @@
       }
     },
     {
-      "key": "amj4k",
-      "name": "🍿爱美剧 • 4K🍿",
-      "type": 3,
-      "api": "csp_Aimeiju",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60
-    },
-    {
-      "key": "苹果4K",
-      "name": "🍎苹果 • 4K🍎",
-      "type": 3,
-      "api": "csp_Apple4K",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 60,
-      "ext": {
-        "appName": "小苹果",
-        "commonKey": "ed5fdsgucxumegqa",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.juechufsh.android.xpg1",
-        "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "1.0.0.3",
-        "decrypt": "1",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-    {
-      "key": "hetun4k",
-      "name": "🐡河豚 • 4K🐡",
-      "type": 3,
-      "api": "csp_HeTun4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "http://43.241.18.119:18004"
-        ]
-      },
-      "timeout": 60
-    },
-    {
       "key": "dbku",
       "name": "独播库",
       "type": 3,
@@ -109,111 +70,6 @@
       "filterable": 1
     },
     {
-      "key": "yidong4k",
-      "name": "📱移动 • 4K📱",
-      "type": 3,
-      "api": "csp_Yidong4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "kanju28",
-      "name": "📺AI • 4K📺",
-      "type": 3,
-      "api": "csp_Kanju28",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "piandi4k",
-      "name": "🎥片帝 • 4K🎥",
-      "type": 3,
-      "api": "csp_PianDi4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://dongpian1.com"
-        ]
-      },
-      "timeout": 60
-    },
-    {
-      "key": "s555",
-      "name": "🎞️555 • 1080🎞️",
-      "type": 3,
-      "api": "csp_S555_1080",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "timeout": 60
-    },
-    {
-      "key": "hxanime",
-      "name": "🌊海星 • 动漫🌊",
-      "type": 3,
-      "api": "csp_HxAnime",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.haixingdmx.com"
-    },
-    {
-      "key": "banri",
-      "name": "🍚半日 • 1080🍚",
-      "type": 3,
-      "api": "csp_App99",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "http://103.217.190.91:19987/app/bn",
-        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
-        "versionName": "3.5.8",
-        "name": "半日闲",
-        "package": "com.yf.lelian",
-        "buildNumber": "2001",
-        "buildSignature": "A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
-      }
-    },
-    {
-      "key": "juquan",
-      "name": "🎬剧圈 • 1080🎬",
-      "type": 3,
-      "api": "csp_App99",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "http://124.221.3.182:19987/app/bn",
-        "LoginPath": "/app/log",
-        "appkey": "d1f0c269eab74d93821fffc9befdbbba",
-        "versionName": "1.2.0",
-        "name": "剧圈圈",
-        "package": "com.qingtangxiaozhuan.xyz",
-        "buildNumber": "2002",
-        "buildSignature": "054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594"
-      }
-    },
-    {
-      "key": "yingtan4k",
-      "name": "🔎影探 • 4K🔎",
-      "type": 3,
-      "api": "csp_YingTan4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://www.maihaolian.com"
-        ]
-      },
-      "timeout": 60
-    },
-    {
       "key": "xianyu8",
       "name": "🐟 咸鱼影视",
       "type": 3,
@@ -224,25 +80,28 @@
       "filterable": 1
     },
     {
-      "key": "茉莉",
-      "name": "🌼茉莉 • 1080🌼",
-      "type": 3,
-      "api": "csp_MacCms",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60,
-      "ext": "http://103.236.72.182:3688"
-    },
-    {
       "key": "hongguo",
-      "name": "🍅红果短剧🍅",
+      "name": "🍅WBOX独家短剧🍅",
       "type": 3,
       "api": "csp_HongGuo",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
   ],
   "lives": []
 }
