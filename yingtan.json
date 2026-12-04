@@ -1,0 +1,17 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1204.jar;md5;6d87ca3f58d9449129d2a26535ccef96",
+  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+  "sites": [
+    {
+      "key": "影探4K",
+      "name": "🔎影探 • 4K🔎",
+      "type": 3,
+      "api": "csp_YingTan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": { "site": ["https://maihaolian.com"] }
+    }
+  ]
+}
