@@ -51,6 +51,15 @@
       "filterable": 1
     },
     {
+      "key": "苹果4K",
+      "name": "🍎苹果 • 4K🍎",
+      "type": 3,
+      "api": "csp_Apple4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "hetun4k",
       "name": "🐡河豚 • 4K🐡",
       "type": 3,
