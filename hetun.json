@@ -1,17 +1,7 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/aimeiju_1204.jar;md5;8e166da874dadf2a427f4723738779aa;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hetun_1204.jar;md5;6f2aea0735c5fbc38951e1cab140d2a8",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hetun_1204.jar;md5;6f2aea0735c5fbc38951e1cab140d2a8",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "sites": [
-    {
-      "key": "爱美剧",
-      "name": "🍿爱美剧 • 4K🍿",
-      "type": 3,
-      "api": "csp_Aimeiju",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60
-    },
     {
       "key": "河豚",
       "name": "🐡河豚 • 4K🐡",
