@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours10.jar;md5;8629e98c2ac801d40356d240601c8fc0;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours10.jar;md5;8629e98c2ac801d40356d240601c8fc0",
   "sites": [
     {
       "key": "河豚",
@@ -13,21 +13,6 @@
       "ext": {
         "site": [
           "http://43.241.18.119:18004"
-        ]
-      }
-    },
-    {
-      "key": "yingtan",
-      "name": "🔎WBOX影探 4K🔎",
-      "type": 3,
-      "api": "csp_YingTan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60,
-      "ext": {
-        "site": [
-          "https://maihaolian.com"
         ]
       }
     },
