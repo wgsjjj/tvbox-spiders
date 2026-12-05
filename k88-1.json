@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports2.jar;md5;9ddbb9b8975cc71d4755710209167b51",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports3.jar;md5;8e011534df42b3378bff344abaca4ce0",
   "sites": [
     {
       "key": "k88",
@@ -27,7 +27,6 @@
       "name": "⚽ 嗨球体育",
       "type": 3,
       "api": "csp_Hiqiu",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hiqiu.jar;md5;e2b3d208733bee2a343fa9804896f32b",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
