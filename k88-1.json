@@ -21,6 +21,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "hiqiu",
+      "name": "⚽ 嗨球体育",
+      "type": 3,
+      "api": "csp_Hiqiu",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hiqiu.jar;md5;e2b3d208733bee2a343fa9804896f32b",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "lives": []
