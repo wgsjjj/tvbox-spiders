@@ -1,9 +1,59 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours10.jar;md5;8629e98c2ac801d40356d240601c8fc0",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours10.jar;md5;8629e98c2ac801d40356d240601c8fc0;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7",
   "sites": [
     {
+      "key": "河豚",
+      "name": "🐡WBOX河豚 4K🐡",
+      "type": 3,
+      "api": "csp_HeTun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "http://43.241.18.119:18004"
+        ]
+      }
+    },
+    {
+      "key": "yingtan",
+      "name": "🔎WBOX影探 4K🔎",
+      "type": 3,
+      "api": "csp_YingTan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "https://maihaolian.com"
+        ]
+      }
+    },
+    {
+      "key": "xbjz",
+      "name": "🍊WBOX橘子 4K🍊",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "base": "http://103.45.132.22:19987/app/bn/v2",
+        "bases": [
+          "http://103.45.132.22:19987/app/bn/v2",
+          "http://124.221.3.182:19987/app/bn/v2"
+        ],
+        "pkg": "com.jymqfh.xee",
+        "ver": "3.0.8",
+        "vc": "308",
+        "name": "嘎嘎嘎嘎"
+      }
+    },
+    {
       "key": "amj4k",
-      "name": "🍿 WBOX爱美剧.4k🍿",
+      "name": "🍿WBOX美剧 4K🍿",
       "type": 3,
       "api": "csp_Aimeiju",
       "searchable": 1,
@@ -32,24 +82,13 @@
       }
     },
     {
-      "key": "xbjz",
-      "name": "🍊WBOX橘子 4K🍊",
+      "key": "hongguo",
+      "name": "🍅WBOX独家短剧🍅",
       "type": 3,
-      "api": "csp_Juzi",
+      "api": "csp_HongGuo",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "base": "http://103.45.132.22:19987/app/bn/v2",
-        "bases": [
-          "http://103.45.132.22:19987/app/bn/v2",
-          "http://124.221.3.182:19987/app/bn/v2"
-        ],
-        "pkg": "com.jymqfh.xee",
-        "ver": "3.0.8",
-        "vc": "308",
-        "name": "嘎嘎嘎嘎"
-      }
+      "filterable": 0
     },
     {
       "key": "dbku",
@@ -78,30 +117,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "hongguo",
-      "name": "🍅WBOX独家短剧🍅",
-      "type": 3,
-      "api": "csp_HongGuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "河豚",
-      "name": "🐡河豚 • 4K🐡",
-      "type": 3,
-      "api": "csp_HeTun",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60,
-      "ext": {
-        "site": [
-          "http://43.241.18.119:18004"
-        ]
-      }
     }
   ],
   "parses": [],
