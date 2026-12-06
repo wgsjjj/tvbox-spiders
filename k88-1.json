@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports2.jar;md5;9ddbb9b8975cc71d4755710209167b51",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports_all.jar;md5;97337370d368532d52085e2947317586",
   "sites": [
     {
       "key": "k88",
@@ -18,7 +18,6 @@
       "name": "⚽ 嗨球体育",
       "type": 3,
       "api": "csp_Hiqiu",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hiqiu_fix.jar;md5;121cd21256052eca0502479d8bf19d51",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -32,6 +31,20 @@
       "quickSearch": 1,
       "filterable": 0
     }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
   ],
   "lives": []
 }
