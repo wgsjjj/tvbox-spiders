@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDi4K.jar;md5;f36b7cd8f4a7f12e91b83ad2249ae1bd",
   "sites": [
     {
       "key": "河豚",
@@ -29,26 +29,6 @@
         "site": [
           "https://maihaolian.com"
         ]
-      }
-    },
-    {
-      "key": "xbjz",
-      "name": "🍊WBOX橘子 4K🍊",
-      "type": 3,
-      "api": "csp_Juzi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "base": "http://103.45.132.22:19987/app/bn/v2",
-        "bases": [
-          "http://103.45.132.22:19987/app/bn/v2",
-          "http://124.221.3.182:19987/app/bn/v2"
-        ],
-        "pkg": "com.jymqfh.xee",
-        "ver": "3.0.8",
-        "vc": "308",
-        "name": "嘎嘎嘎嘎"
       }
     },
     {
@@ -117,6 +97,21 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "piandi4k",
+      "name": "🎥片帝 • 4K🎥",
+      "type": 3,
+      "api": "csp_PianDi4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": [
+          "https://dongpian1.com"
+        ]
+      },
+      "timeout": 60
     }
   ],
   "parses": [],
