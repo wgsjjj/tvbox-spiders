@@ -1,50 +1,75 @@
-# wbox
+# tvbox-spiders
 
-个人学习专用。
+TVBox csp spider jars + 订阅配置（纯静态文件，无构建）
 
-## 用途
+## 订阅
 
-存放本人日常学习过程中用到的配置文件与依赖包，仅用于个人技术研究与自测。
-
-## 说明
-
-- 本仓库为个人使用，不含任何商业内容
-- 所有文件仅供本人学习环境使用
-- 不做分发、不对外提供服务
-
-## 可用订阅
-
-| 类型 | 配置 | 说明 |
-|---|---|---|
-| 点播 | `WBOX.json` | 主配置（依赖 `allspider15.jar`）|
-| 体育 | `k88-1.json` / `k88-1b.json` | 依赖 `sports.jar` |
-| 橘子4K | `juzi.json` | 依赖 `juzi_1202i.jar` |
-| 大师兄 | `dsx.json` | 依赖 `dsx_1203b.jar` |
-
-访问方式（国内加速）：
-
-```
-https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/<文件名>
-```
-
-## 目录
-
-| 文件 | 说明 |
+| 用途 | 链接 |
 |---|---|
-| `WBOX.json` | 点播配置 |
-| `allspider15.jar` | 点播依赖包 |
-| `k88-1.json` `k88-1b.json` | 体育配置 |
-| `sports.jar` | 体育依赖包 |
-| `juzi.json` | 橘子4K 配置 |
-| `juzi_1202i.jar` | 橘子4K 依赖包 |
-| `dsx.json` | 大师兄影视 配置 |
-| `dsx_1203b.jar` | 大师兄影视 依赖包 |
-| `juzi13.json` `juzi14.json` `juzi_v11.json` | 橘子历史配置（含各自依赖）|
-| `v-51a73e30.json` | 杂项配置 |
-| `kankanya.py` | 看看鸭接口脚本 |
+| WBOX 全量订阅 | `https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/WBOX.json` |
+| 88看球 + 嗨球 + 咖啡直播 | `k88-1.json` |
+| 片帝（含 jar） | `WBOX.json` 里第 1 项 `piandi4k` |
 
-## 更新记录
+## Cloudflare Workers 部署
 
-- 2026-12-03：清理 31 个历史测试 jar，释放 25 MB；移除华视界源（Cloudflare 国内访问不稳）
+本仓库是**纯静态资源**，无需构建。
 
-以上均为个人学习环境自用文件，无其他用途。
+### 配置（已在仓库内）
+
+- `wrangler.jsonc` — `assets.directory: "./"`，直接部署根目录所有文件
+- `.assetsignore` — 排除 `.git` / `*.py` / 日志
+- `package.json` — 锁定 `wrangler@^4.171.1`，避免每次临时下载最新版
+
+### Dashboard 构建设置
+
+| 项 | 值 |
+|---|---|
+| **构建命令** | `npm install`（或留空） |
+| **部署命令** | `npx wrangler deploy` |
+| **根目录** | `/`（仓库根，非 monorepo） |
+
+### 或本地部署
+
+```bash
+npm install
+npx wrangler deploy
+```
+
+### 部署后的地址
+
+```
+https://tvbox-spiders.<你的子域>.workers.dev/WBOX.json
+https://tvbox-spiders.<你的子域>.workers.dev/pian4k.jar
+```
+
+**注意：Workers 免费版单文件最大 25 MB、单次部署总量 25 MB（压缩后）。本仓库 18.9 MB 未压缩，可以过。**
+
+## 目录说明
+
+```
+.
+├── wrangler.jsonc          部署配置
+├── .assetsignore           部署排除规则
+├── package.json            wrangler 版本锁定
+├── WBOX.json               ★ 主订阅（10 个站，含片帝）
+├── pian4k.jar              ★ 片帝 type:3 spider（csp_PianDi）
+├── yingtan_1205.jar        影探（WBOX.json 引用）
+├── ours13.jar              pian4k.jar 的 classes.dex 来源（重编译用）
+├── k88-1.json              88看球 + 嗨球 + 咖啡直播订阅
+├── sports_v6.jar           上面订阅用的 jar
+├── dongpian/
+│   ├── PianDi.java         片帝 spider 源码
+│   └── Spider.java         基类 stub（编译用，不打包）
+└── qr/                     m3u8 测试资源
+```
+
+## 片帝 spider 要点
+
+详见 `tvbox-notes` 私有仓库的《经验与踩坑库.md》第 18 章，摘要：
+
+- **签名**：`HMAC-SHA256(SECRET, "{METHOD}\n{path}\n{ts}\n{nonce}")` — 换行分隔，不是空格
+- **搜索参数**：`q`（`keyword`/`search`/`query` 都被忽略）
+- **详情懒解析**：只请求 `catalog`，线路名用预置常量，点播时才换票
+- **`playback_source_id` 每集不同**：必须按 `label` 匹配
+- **分类必须带 `sort=heat_desc`**：不带返回空
+- **「最近更新」分类不存在**：`updated_desc`/`update_desc`/`latest` 全是空
