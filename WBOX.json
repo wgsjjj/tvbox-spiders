@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDi4K.jar;md5;011fc4d3c40d1aa472a233c790c603fb",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDiOfficial.jar;md5;811b9e1992f98b0b1ee764ae297a277a",
   "sites": [
     {
       "key": "河豚",
@@ -100,16 +100,15 @@
     },
     {
       "key": "piandi4k",
-      "name": "🎥片帝·官方 4K🎥",
+      "name": "🎥懂片帝·官方 4K🎥",
       "type": 3,
-      "api": "csp_PianDi4K2",
+      "api": "csp_PianDiOfficial",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "site": [
-          "https://dongpian1.com"
-        ]
+        "account": "wgsjjj",
+        "password": "a12345678"
       },
       "timeout": 60
     }
