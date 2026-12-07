@@ -1,6 +1,23 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDiOfficial.jar;md5;ac1f73b14ed4a6f848b5ccd1a44561b2",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pian4k.jar;md5;939c442dec84ff43dc76a712523c0ba3;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7",
   "sites": [
+    {
+      "key": "piandi4k",
+      "name": "🎥WBOX片帝 4K🎥",
+      "type": 3,
+      "api": "csp_PianDi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90,
+      "ext": {
+        "site": [
+          "https://dongpian1.com"
+        ],
+        "account": "wgsjjj",
+        "password": "a12345678"
+      }
+    },
     {
       "key": "河豚",
       "name": "🐡WBOX河豚 4K🐡",
@@ -29,6 +46,26 @@
         "site": [
           "https://maihaolian.com"
         ]
+      }
+    },
+    {
+      "key": "xbjz",
+      "name": "🍊WBOX橘子 4K🍊",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "base": "http://103.45.132.22:19987/app/bn/v2",
+        "bases": [
+          "http://103.45.132.22:19987/app/bn/v2",
+          "http://124.221.3.182:19987/app/bn/v2"
+        ],
+        "pkg": "com.jymqfh.xee",
+        "ver": "3.0.8",
+        "vc": "308",
+        "name": "嘎嘎嘎嘎"
       }
     },
     {
@@ -97,20 +134,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "piandi4k",
-      "name": "🎥懂片帝·官方 4K🎥",
-      "type": 3,
-      "api": "csp_PianDiOfficial",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "account": "wgsjjj",
-        "password": "a12345678"
-      },
-      "timeout": 60
     }
   ],
   "parses": [],
