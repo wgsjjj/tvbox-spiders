@@ -1,0 +1,23 @@
+# .assetsignore —— 不部署到 Cloudflare 的文件
+# 语法同 .gitignore
+
+# Git 相关
+.git
+.gitignore
+.gitattributes
+.github
+
+# Python 源码（不对外提供）
+*.py
+__pycache__
+*.pyc
+
+# 临时/日志
+*.log
+*.bak
+*.tmp
+
+# 编辑器
+.vscode
+.idea
+*.swp
