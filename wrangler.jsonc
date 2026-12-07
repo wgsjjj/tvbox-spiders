@@ -1,18 +1,12 @@
 // Cloudflare Workers 静态资源部署配置
-// 仓库是纯静态文件（jar + json），无构建步骤
+// 纯静态文件，无构建步骤；资源在 public/ 子目录，天然不含 node_modules
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "tvbox-spiders",
   "compatibility_date": "2026-12-07",
   "assets": {
-    // 文件就在仓库根目录，所以指向 ./
-    "directory": "./",
-    // 不是 SPA，404 直接返回 404（不要回落到 index.html）
+    "directory": "./public",
     "not_found_handling": "none",
-    // 每次请求按需取最新文件（避免 CDN 缓存旧 jar）
     "run_worker_first": false
-  },
-  // 静态资源已在 assets 里，不需要再跑 Worker 脚本
-  // 如果 Cloudflare 要求必须有 main，把下面这行取消注释并使用 worker.js
-  // "main": "./worker.js"
+  }
 }
