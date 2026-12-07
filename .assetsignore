@@ -1,9 +1,0 @@
-# .assetsignore —— 只对 assets.directory 生效（现在指向 ./public）
-# public/ 里只有要发布的文件，这里仅兜底
-
-**/node_modules
-**/.git
-**/.wrangler
-**/.DS_Store
-**/__pycache__
-**/*.pyc
