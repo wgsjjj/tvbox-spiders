@@ -1,6 +1,31 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;880afa23a053672968eb73b33e271a40",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;d73a2ed0ecf6e764ef69fe1faddca596",
   "sites": [
+    {
+      "key": "juzhi",
+      "name": "🍊WBOX橘子V5 4K🍊",
+      "type": 3,
+      "api": "csp_Juzhi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90
+    },
+    {
+      "key": "河豚",
+      "name": "🐡WBOX河豚 4K🐡",
+      "type": 3,
+      "api": "csp_HeTun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "http://43.241.18.119:18004"
+        ]
+      }
+    },
     {
       "key": "piandi4k",
       "name": "🎥WBOX片帝 4K🎥",
@@ -16,21 +41,6 @@
         ],
         "account": "wgsjjj",
         "password": "a12345678"
-      }
-    },
-    {
-      "key": "河豚",
-      "name": "🐡WBOX河豚 4K🐡",
-      "type": 3,
-      "api": "csp_HeTun",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 60,
-      "ext": {
-        "site": [
-          "http://43.241.18.119:18004"
-        ]
       }
     },
     {
