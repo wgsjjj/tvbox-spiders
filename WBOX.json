@@ -1,6 +1,46 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDi4K.jar;md5;d7bf30ca05c2d5a82467baa923d2e359",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/ours13.jar;md5;395878e73a467d1346fbe90912f3f1a1;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/yingtan_1205.jar;md5;e027af46fa34dda9660f47a213e03fd7;https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDi4K.jar;md5;d7bf30ca05c2d5a82467baa923d2e359",
   "sites": [
+    {
+      "key": "河豚",
+      "name": "🐡WBOX河豚 4K🐡",
+      "type": 3,
+      "api": "csp_HeTun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "http://43.241.18.119:18004"
+        ]
+      }
+    },
+    {
+      "key": "yingtan",
+      "name": "🔎WBOX影探 4K🔎",
+      "type": 3,
+      "api": "csp_YingTan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "https://maihaolian.com"
+        ]
+      }
+    },
+    {
+      "key": "amj4k",
+      "name": "🍿WBOX美剧 4K🍿",
+      "type": 3,
+      "api": "csp_Aimeiju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60
+    },
     {
       "key": "dsx",
       "name": "🐒WBOX师兄 4K🐒",
