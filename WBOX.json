@@ -1,0 +1,154 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;880afa23a053672968eb73b33e271a40",
+  "sites": [
+    {
+      "key": "piandi4k",
+      "name": "🎥WBOX片帝 4K🎥",
+      "type": 3,
+      "api": "csp_PianDi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90,
+      "ext": {
+        "site": [
+          "https://dongpian1.com"
+        ],
+        "account": "wgsjjj",
+        "password": "a12345678"
+      }
+    },
+    {
+      "key": "河豚",
+      "name": "🐡WBOX河豚 4K🐡",
+      "type": 3,
+      "api": "csp_HeTun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "http://43.241.18.119:18004"
+        ]
+      }
+    },
+    {
+      "key": "yingtan",
+      "name": "🔎WBOX影探 4K🔎",
+      "type": 3,
+      "api": "csp_YingTan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60,
+      "ext": {
+        "site": [
+          "https://maihaolian.com"
+        ]
+      }
+    },
+    {
+      "key": "xbjz",
+      "name": "🍊WBOX橘子 4K🍊",
+      "type": 3,
+      "api": "csp_Juzi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "base": "http://103.45.132.22:19987/app/bn/v2",
+        "bases": [
+          "http://103.45.132.22:19987/app/bn/v2",
+          "http://124.221.3.182:19987/app/bn/v2"
+        ],
+        "pkg": "com.jymqfh.xee",
+        "ver": "3.0.8",
+        "vc": "308",
+        "name": "嘎嘎嘎嘎"
+      }
+    },
+    {
+      "key": "amj4k",
+      "name": "🍿WBOX美剧 4K🍿",
+      "type": 3,
+      "api": "csp_Aimeiju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "dsx",
+      "name": "🐒WBOX师兄 4K🐒",
+      "type": 3,
+      "api": "csp_DaShiXiong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "app2.dsx.ac",
+        "path": "/ndsx.php/v7/logs",
+        "pkg": "com.suishenji.cdscc.zaae",
+        "buildTime": "1794917097147",
+        "ver": "4.1.3",
+        "vc": "4013",
+        "platVer": "TKQ1.220829.002 test-keys",
+        "signMd5": "720faa1f13f291fd0ea6bc7e3e18c44c",
+        "apkLength": "32212155"
+      }
+    },
+    {
+      "key": "hongguo",
+      "name": "🍅WBOX独家短剧🍅",
+      "type": 3,
+      "api": "csp_HongGuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "dbku",
+      "name": "独播库",
+      "type": 3,
+      "api": "csp_Dbku",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xiaopingguo",
+      "name": "🍎小苹果 · 荐片",
+      "type": 3,
+      "api": "csp_Jianpian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "xianyu8",
+      "name": "🐟 咸鱼影视",
+      "type": 3,
+      "api": "csp_Xianyu8",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [
+    "youku",
+    "qq",
+    "iqiyi",
+    "qiyi",
+    "letv",
+    "sohu",
+    "tudou",
+    "pptv",
+    "mgtv",
+    "wasu",
+    "bilibili"
+  ],
+  "lives": []
+}
