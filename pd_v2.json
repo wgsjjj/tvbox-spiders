@@ -1,0 +1,19 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDiV2.jar;md5;117cfc7e05bc27a36f8d41fbd3e8e854",
+  "sites": [
+    {
+      "key": "pdi",
+      "name": "懂片帝V2",
+      "type": 3,
+      "api": "csp_PianDiOfficial",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "account": "wgsjjj",
+        "password": "a12345678"
+      },
+      "timeout": 60
+    }
+  ]
+}
