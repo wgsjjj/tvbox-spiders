@@ -1,0 +1,49 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDiProbe.jar;md5;cf83ee802236273c4a2ff67472d3992e",
+  "sites": [
+    {
+      "key": "t1min",
+      "name": "T1-探针Min",
+      "type": 3,
+      "api": "csp_PianDiMin",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "t2a",
+      "name": "T2-ProbeA",
+      "type": 3,
+      "api": "csp_ProbeA",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "t3b",
+      "name": "T3-ProbeB",
+      "type": 3,
+      "api": "csp_ProbeB",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "t4c",
+      "name": "T4-ProbeC",
+      "type": 3,
+      "api": "csp_ProbeC",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "t5off",
+      "name": "T5-懂片帝正式",
+      "type": 3,
+      "api": "csp_PianDiOfficial",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "account": "wgsjjj",
+        "password": "a12345678"
+      }
+    }
+  ]
+}
