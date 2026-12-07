@@ -1,0 +1,29 @@
+{
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/pianDiTest.jar;md5;63067943bd6424e50ff413db5b955b47",
+  "sites": [
+    {
+      "key": "pdmin",
+      "name": "【探针】PianDiMin 20KB",
+      "type": 3,
+      "api": "csp_PianDiMin",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 30
+    },
+    {
+      "key": "pdofficial",
+      "name": "【正式】懂片帝·官方 4K",
+      "type": 3,
+      "api": "csp_PianDiOfficial",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "account": "wgsjjj",
+        "password": "a12345678"
+      },
+      "timeout": 60
+    }
+  ]
+}
