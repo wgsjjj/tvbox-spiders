@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {
+      "key": "dongpian",
+      "name": "🎬懂片帝-官方线",
+      "type": 1,
+      "api": "http://192.168.100.222:18900/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 120
+    }
+  ],
+  "lives": [],
+  "parses": [],
+  "flags": [],
+  "ijk": [],
+  "doh": [],
+  "wallpaper": "",
+  "warning": "懂片帝 | 只出官方/专享线 | 详情4秒出9条线 | 点播时按需解析真实地址(3-8s)"
+}
