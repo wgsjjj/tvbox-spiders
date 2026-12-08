@@ -30,16 +30,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
-    },
-    {
-      "key": "ppv",
-      "name": "🏟 PPV体育",
-      "type": 3,
-      "api": "csp_CspPpv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "timeout": 90
     }
   ],
   "parses": [],
