@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports_v6.jar;md5;41aa4381da3461c85d5dd3ed0086c16a",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/sports_v6.jar;md5;3af902c484cb6d4e18468fe7fb55f71c",
   "sites": [
     {
       "key": "hiqiu",
@@ -30,6 +30,16 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "dami",
+      "name": "🍚 大米直播",
+      "type": 3,
+      "api": "csp_DaMi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "timeout": 90
     }
   ],
   "parses": [],
