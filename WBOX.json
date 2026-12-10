@@ -2,6 +2,16 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;476f38ec37ee2277022421a6e10b10b4",
   "sites": [
     {
+      "key": "duoduo4k",
+      "name": "🎬WBOX多多 4K🎬",
+      "type": 3,
+      "api": "csp_DuoDuo4K",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90
+    },
+    {
       "key": "gulu",
       "name": "🫧WBOX咕噜咕噜🫧",
       "type": 3,
@@ -119,16 +129,6 @@
         "signMd5": "720faa1f13f291fd0ea6bc7e3e18c44c",
         "apkLength": "32212155"
       }
-    },
-    {
-      "key": "duoduo4k",
-      "name": "🎬WBOX多多 4K🎬",
-      "type": 3,
-      "api": "csp_DuoDuo4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 90
     },
     {
       "key": "hongguo",
