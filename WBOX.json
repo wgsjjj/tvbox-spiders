@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;272f3bef1dac0f774c9174fd87e1de9c",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;cee7659fdbc697a12df99354abd74ab0",
   "sites": [
     {
       "key": "gulu",
@@ -122,9 +122,9 @@
     },
     {
       "key": "hongguo",
-      "name": "🍅WBOX独家短剧🍅",
+      "name": "🍅红果短剧·榜单",
       "type": 3,
-      "api": "csp_HongGuo",
+      "api": "csp_HongGuoPlus",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
