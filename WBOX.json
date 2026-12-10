@@ -2,6 +2,16 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox.jar;md5;ee31c6feb77272ec925c0872b7b7faf5",
   "sites": [
     {
+      "key": "juzhi",
+      "name": "🍊WBOX橘子V5 4K🍊",
+      "type": 3,
+      "api": "csp_Juzhi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90
+    },
+    {
       "key": "duoduo4k",
       "name": "🎬WBOX多多 4K🎬",
       "type": 3,
@@ -16,16 +26,6 @@
       "name": "🫧WBOX咕噜咕噜🫧",
       "type": 3,
       "api": "csp_Gulu",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 90
-    },
-    {
-      "key": "juzhi",
-      "name": "🍊WBOX橘子V5 4K🍊",
-      "type": 3,
-      "api": "csp_Juzhi",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
