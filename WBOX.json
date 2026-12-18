@@ -2,16 +2,6 @@
   "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox5.jar;md5;449ee0c0ae8ea4cd53de470da4c6a5fe",
   "sites": [
     {
-      "key": "juzhi",
-      "name": "🍊WBOX橘子V5 4K🍊",
-      "type": 3,
-      "api": "csp_Juzhi",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 90
-    },
-    {
       "key": "dsx",
       "name": "🐒WBOX师兄 4K🐒",
       "type": 3,
@@ -31,6 +21,16 @@
         "apkLength": "34785809",
         "apkPath": "/data/app/~~M79JgHhIZxXgLdVIDXmYyQ==/com.ld.mcy.dk1-TW6dejyaXNcfC4koQi2Zzw==/base.apk"
       }
+    },
+    {
+      "key": "juzhi",
+      "name": "🍊WBOX橘子V5 4K🍊",
+      "type": 3,
+      "api": "csp_Juzhi",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 90
     },
     {
       "key": "duoduo4k",
