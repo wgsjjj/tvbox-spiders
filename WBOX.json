@@ -1,6 +1,56 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox5.jar;md5;449ee0c0ae8ea4cd53de470da4c6a5fe",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox6.jar;md5;707009b3cffb373fa54606fd33303cc6",
   "sites": [
+    {
+      "key": "腾讯1080",
+      "name": "🐧腾讯 • 1080🐧",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "api": "csp_XbTvTencent"
+    },
+    {
+      "key": "芒果1080",
+      "name": "🥭芒果 • 1080🥭",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "api": "csp_XbTvMango"
+    },
+    {
+      "key": "哔哩1080",
+      "name": "📼哔哩 • 1080📼",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "api": "csp_XbTvBili"
+    },
+    {
+      "key": "爱奇艺1080",
+      "name": "🥝爱奇艺 • 1080🥝",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "api": "csp_XbTvIqiyi"
+    },
+    {
+      "key": "优酷1080",
+      "name": "🎬优酷 • 1080🎬",
+      "type": 3,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "api": "csp_XbTvYouku"
+    },
     {
       "key": "dsx",
       "name": "🐒WBOX师兄 4K🐒",
