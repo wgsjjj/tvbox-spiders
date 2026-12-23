@@ -33,16 +33,6 @@
       "timeout": 90
     },
     {
-      "key": "duoduo4k",
-      "name": "🎬WBOX多多 4K🎬",
-      "type": 3,
-      "api": "csp_DuoDuo4K",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "timeout": 90
-    },
-    {
       "key": "gulu",
       "name": "🫧WBOX咕噜咕噜🫧",
       "type": 3,
@@ -227,15 +217,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
-    },
-    {
-      "key": "SmTv",
-      "name": "🐕皮皮狗4K🐕",
-      "type": 3,
-      "api": "csp_SmTv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     }
   ],
   "parses": [],
