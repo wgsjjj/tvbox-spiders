@@ -23,6 +23,16 @@
       }
     },
     {
+      "key": "SmTv",
+      "name": "🐕皮皮狗4K🐕",
+      "type": 3,
+      "api": "csp_SmTv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"account\": \"68d24f5b625d83da\", \"token\": \"399209c155cc3e9951dc063812a995e9\", \"machineid\": \"69219610ce46131e\"}"
+    },
+    {
       "key": "juzhi",
       "name": "🍊WBOX橘子V5 4K🍊",
       "type": 3,
@@ -217,16 +227,6 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
-    },
-    {
-      "key": "SmTv",
-      "name": "🐕皮皮狗4K🐕",
-      "type": 3,
-      "api": "csp_SmTv",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "{\"account\": \"68d24f5b625d83da\", \"token\": \"399209c155cc3e9951dc063812a995e9\", \"machineid\": \"69219610ce46131e\"}"
     }
   ],
   "parses": [],
