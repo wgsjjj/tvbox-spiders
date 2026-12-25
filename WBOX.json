@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox11.jar;md5;9853e0a23c42199738bce100d66b9825",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox15.jar;md5;2f88f2b6233e5335b40601a3401e184f",
   "sites": [
     {
       "key": "dsx",
@@ -217,6 +217,16 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
+    },
+    {
+      "key": "SmTv",
+      "name": "🐕皮皮狗4K🐕",
+      "type": 3,
+      "api": "csp_SmTv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "{\"account\": \"68d24f5b625d83da\", \"token\": \"399209c155cc3e9951dc063812a995e9\", \"machineid\": \"69219610ce46131e\"}"
     }
   ],
   "parses": [],
