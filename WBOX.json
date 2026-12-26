@@ -33,6 +33,18 @@
       "ext": "{\"account\": \"68d24f5b625d83da\", \"token\": \"399209c155cc3e9951dc063812a995e9\", \"machineid\": \"69219610ce46131e\"}"
     },
     {
+      "key": "xiaoshan",
+      "name": "⛰️小山影视⛰️",
+      "type": 3,
+      "api": "csp_XiaoShanHot",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan_hot.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 60
+    },
+    {
       "key": "juzhi",
       "name": "🍊WBOX橘子V5 4K🍊",
       "type": 3,
@@ -229,18 +241,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
-      "timeout": 60
-    },
-    {
-      "key": "xiaoshan",
-      "name": "⛰️小山影视⛰️",
-      "type": 3,
-      "api": "csp_XiaoShan",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "changeable": 0,
       "timeout": 60
     }
   ],
