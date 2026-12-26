@@ -37,7 +37,7 @@
       "name": "WBOX小山4k",
       "type": 3,
       "api": "csp_XiaoShanHot",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan_hot2.jar",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan_hot.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
