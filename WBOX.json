@@ -181,6 +181,18 @@
       "filterable": 0
     },
     {
+      "key": "hongguoduanju",
+      "name": "红果短剧聚合",
+      "type": 3,
+      "api": "csp_HongGuoDrama",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hongguo.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "timeout": 60
+    },
+    {
       "key": "飞速1080",
       "name": "🚀飞速 • 1080🚀",
       "type": 3,
