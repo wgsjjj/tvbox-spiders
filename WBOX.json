@@ -230,6 +230,18 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
+    },
+    {
+      "key": "xiaoshan",
+      "name": "⛰️小山影视⛰️",
+      "type": 3,
+      "api": "csp_XiaoShan",
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan.jar",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 60
     }
   ],
   "parses": [],
