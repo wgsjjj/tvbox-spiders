@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox17.jar;md5;92ccf5ce86d9d2ed4f750d3778d9263f",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox18.jar;md5;940429ce719b6edcb967b34f489340b1",
   "sites": [
     {
       "key": "dsx",
@@ -48,12 +48,11 @@
       "key": "juzhi",
       "name": "🍊WBOX橘子V5 4K🍊",
       "type": 3,
-      "api": "csp_JuZhi4K",
+      "api": "csp_Juzhi",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 90,
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzhi4k.jar"
+      "timeout": 90
     },
     {
       "key": "gulu",
