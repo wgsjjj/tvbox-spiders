@@ -48,11 +48,12 @@
       "key": "juzhi",
       "name": "🍊WBOX橘子V5 4K🍊",
       "type": 3,
-      "api": "csp_Juzhi",
+      "api": "csp_JuZhi4K",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "timeout": 90
+      "timeout": 90,
+      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/juzhi4k.jar"
     },
     {
       "key": "gulu",
