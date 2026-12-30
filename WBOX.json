@@ -224,16 +224,6 @@
       "filterable": 1
     },
     {
-      "key": "xianyu8",
-      "name": "🐟 咸鱼影视",
-      "type": 3,
-      "api": "csp_Xianyu8",
-      "ext": "",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "xiuyun",
       "name": "☁️WBOX秀云搜索☁️",
       "type": 3,
