@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox19.jar;md5;983114e7e07ac2109381bd72c176504f",
+  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox20.jar;md5;1dc7aa55a298d3547ac6d384a21b6684",
   "sites": [
     {
       "key": "dsx",
@@ -258,5 +258,14 @@
     "wasu",
     "bilibili"
   ],
-  "lives": []
+  "lives": [
+    {
+      "name": "中国视听",
+      "type": 0,
+      "api": "csp_ZhongguoShiting",
+      "url": "",
+      "ext": "",
+      "playerType": 1
+    }
+  ]
 }
