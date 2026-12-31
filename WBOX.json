@@ -1,5 +1,5 @@
 {
-  "spider": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/wbox21.jar;md5;1f99c9d8290995002b3a18f19756670a",
+  "spider": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/wbox23.jar;md5;1a59dab0b7492c4a7522c58f68562b9e",
   "sites": [
     {
       "key": "dsx",
@@ -10,16 +10,16 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "host": "appp.dsx.ac",
+        "host": "app.arkplansuk.com",
         "path": "/ndsx.php/v7/logs",
-        "pkg": "com.ld.mcy.dk1",
-        "buildTime": "1796658348939",
-        "ver": "4.5.1",
-        "vc": "4501",
-        "platVer": "TKQ1.220829.002 test-keys",
-        "signMd5": "6b2070a8c570531615eeaceca796a8f2",
-        "apkLength": "34785809",
-        "apkPath": "/data/app/~~M79JgHhIZxXgLdVIDXmYyQ==/com.ld.mcy.dk1-TW6dejyaXNcfC4koQi2Zzw==/base.apk"
+        "pkg": "com.ld.mcy.dk3",
+        "buildTime": "1798454609920",
+        "ver": "4.5.3",
+        "vc": "4503",
+        "platVer": "p291_iptv-userdebug 9 PPR1.180610.011 1.1.2 test-keys",
+        "signMd5": "086f563e458bf69cd0eda19ec2b5bff7",
+        "apkLength": "47957279",
+        "apkPath": "/data/app/com.ld.mcy.dk3/base.apk"
       }
     },
     {
@@ -30,14 +30,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "{\"account\": \"b38733c6dff37a62\", \"token\": \"c78252a8df208c2f0a70e23f2ae1fa91\", \"machineid\": \"5735eee084e27dba\"}"
+      "ext": "{\"account\": \"b38733c6dff37a62\", \"token\": \"1907bfd96381df852a93ac3565e6738c\", \"machineid\": \"5735eee084e27dba\"}"
     },
     {
       "key": "xiaoshan",
       "name": "⛰️WBOX小山4k⛰️",
       "type": 3,
       "api": "csp_XiaoShanHot",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/xiaoshan_hot.jar",
+      "jar": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/xiaoshan_hot.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -197,7 +197,7 @@
       "name": "🍅红果短剧聚合🍅",
       "type": 3,
       "api": "csp_HongGuoDrama",
-      "jar": "https://ghfast.top/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/hongguo.jar",
+      "jar": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/hongguo.jar",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -255,6 +255,31 @@
       "api": "csp_ZhongguoShiting",
       "url": "",
       "ext": "",
+      "playerType": 1
+    },
+    {
+      "name": "小凯专用",
+      "type": 0,
+      "api": "csp_XiaokaiLive",
+      "url": "",
+      "ext": "",
+      "playerType": 1
+    },
+    {
+      "name": "星港电视",
+      "type": 0,
+      "api": "xinggang",
+      "url": "https://img.freetv.us.ci/gangtaitong",
+      "ext": {
+        "bases": [
+          "https://img.freetv.us.ci/gangtaitong",
+          "http://161.33.167.171/gangtaitong"
+        ],
+        "ua": "FreeTV/1.2 AndroidTV",
+        "cert": "5017eb7d284255a119a6e3925bbd0ae35770a23f3041b20d4abb0aa4f935e439",
+        "salt": "gmuaDvbpErd{jtc~q@owF`}kyf",
+        "ttlSec": 21600
+      },
       "playerType": 1
     }
   ]
