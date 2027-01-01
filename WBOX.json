@@ -1,5 +1,5 @@
 {
-  "spider": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/wbox23.jar;md5;1a59dab0b7492c4a7522c58f68562b9e",
+  "spider": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/wbox24.jar;md5;f5108e2ce37a3fa7decb6458e54efa81",
   "sites": [
     {
       "key": "dsx",
@@ -232,6 +232,21 @@
       "quickSearch": 1,
       "filterable": 0,
       "timeout": 60
+    },
+    {
+      "key": "稀饭next",
+      "name": "🍚稀饭 • next🍚",
+      "type": 3,
+      "api": "csp_XiFanNext",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "danmaku": 0,
+      "timeout": 30,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
     }
   ],
   "parses": [],
