@@ -1,6 +1,42 @@
 {
-  "spider": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/wbox26.jar;md5;a00c2a86eb38adb4abeb2aeec4891034",
+  "spider": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/wbox28.jar;md5;9691834ad3211e25a73957ab146990df",
   "sites": [
+    {
+      "key": "tmdb_home",
+      "name": "微信公众号：W.技术站",
+      "type": 3,
+      "api": "csp_TmdbHome",
+      "jar": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/tmdb_home.jar",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "changeable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "apple4k",
+      "name": "🍎WBOX苹果 4K🍎",
+      "type": 3,
+      "api": "csp_WboxApple4K",
+      "jar": "https://cnb.cool/wbox171751/wbox/-/git/raw/main/03-jar/apple4k_wbox.jar;md5;ec48ca0a04739378ee489d09411d9b75",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "timeout": 60,
+      "ext": {
+        "appName": "小苹果",
+        "commonKey": "ed5fdsgucxumegqa",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
+        "host": "",
+        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "version": "1.0.0.3",
+        "decrypt": "1"
+      }
+    },
     {
       "key": "dsx",
       "name": "🐒WBOX师兄 4K🐒",
